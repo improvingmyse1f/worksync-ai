@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "WorkSync AI - Smart Planner",
+  "version": "1.0.0",
+  "description": "AI-powered work log parser and personal planner.",
+  "permissions": [
+    "storage",
+    "sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "src/entries/fullscreen.html"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Open WorkSync AI",
+    "default_popup": "src/entries/popup.html"
+  },
+  "options_page": "src/entries/options.html",
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "minimum_chrome_version": "114"
+}
